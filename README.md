@@ -1,4 +1,4 @@
-# Ease – Platform Kesehatan Mental dengan AI Pendamping
+# Seriva – Platform Kesehatan Mental dengan AI Pendamping
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
